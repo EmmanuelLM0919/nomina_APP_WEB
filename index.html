@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Nómina</title>
+    <link rel="stylesheet" href="style_nom.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>Registro de Nómina</h2>
+        <form id="nominaForm">
+            <label>ID Empleado:</label>
+            <input type="text" id="idEmpleado">
+
+            <label>Nombre:</label>
+            <input type="text" id="nombre">
+
+            <label>Horas trabajadas (semana):</label>
+            <input type="number" id="horas">
+
+            <label>Costo por hora:</label>
+            <input type="number" id="costo">
+
+            <label>Horas Normales:</label>
+            <input type="text" id="horasNormales" disabled>
+
+            <label>Horas Extras:</label>
+            <input type="text" id="horasExtras" disabled>
+
+            <label>Subtotal:</label>
+            <input type="text" id="subtotal" disabled>
+
+            <label>ISPT (10%):</label>
+            <input type="text" id="ispt" disabled>
+
+            <label>Monto a Pagar:</label>
+            <input type="text" id="pago" disabled>
+
+            <div class="btn-group">
+                <button type="button" class="btn-calc" onclick="calcular()">Calcular</button>
+                <button type="reset" class="btn-clear">Limpiar</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Script externo -->
+    <script src="script_rdc.js"></script>
+</body>
+
+</html>
